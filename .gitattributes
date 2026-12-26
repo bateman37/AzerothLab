@@ -1,0 +1,10 @@
+# El generador integra literalmente los catálogos, scripts y créditos.
+# Conservar los bytes de la distribución en todos los sistemas.
+/Aplicacion/** -text
+/boot/** -text
+/ACTUALIZACIONES.json -text
+/INICIAR.bat -text whitespace=cr-at-eol
+/PUBLICAR_VERSION.bat -text whitespace=cr-at-eol
+/LEEME.txt -text whitespace=cr-at-eol
+/PUBLICAR_EN_GITHUB.txt -text whitespace=cr-at-eol
+/Aplicacion/src/maga.webp binary

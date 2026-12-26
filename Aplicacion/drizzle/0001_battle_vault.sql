@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS battle_vault (
+  owner_key TEXT PRIMARY KEY NOT NULL,
+  rev TEXT NOT NULL,
+  sealed TEXT NOT NULL
+);

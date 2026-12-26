@@ -1,0 +1,64 @@
+VERSIÓN 1.0.3 YA CONFIGURADA PARA bateman37/AzerothLab
+Para esta entrega puedes subir directamente los archivos de la carpeta de release.
+No hace falta ejecutar el publicador si ya tienes ambos archivos preparados.
+
+AZEROTHLAB | GUIA PARA EL ADMINISTRADOR
+
+PRIMERA VEZ (solo tu, el administrador)
+1. Crea un repositorio PUBLICO en https://github.com/new, por ejemplo
+   AzerothLab. No lo crees en una cuenta ajena. Marca Add README para
+   tener un primer commit. La cuenta y el nombre del repositorio son tuyos.
+2. Cierra AzerothLab. Ejecuta PUBLICAR_VERSION.bat y escribe el repositorio
+   real (propietario/AzerothLab o su URL GitHub). Confirma.
+   El script recuerda el repositorio para las proximas publicaciones
+   en este PC. No solicita un token ni inicia sesion.
+3. Abre PUBLICAR\v1.0.3\SUBIR_A_GITHUB.txt. Sigue los pasos para crear
+   una GitHub Release estable, etiqueta v1.0.3, y adjuntar los dos archivos:
+     AzerothLab_v1_0_3_Windows_x64.zip
+     AzerothLab-update-v1.json.gz
+   El ZIP de instalacion generado contiene tu repositorio real configurado.
+   El JSON.GZ es el paquete que leeran los actualizadores. NO se abre ni
+   descomprime manualmente. Publica la release; no la marques prerelease.
+4. Comparte con tus cuatro colegas el enlace al ZIP de la release, no
+   el ZIP original sin configurar. Cada uno lo extrae en una carpeta
+   propia con permiso de escritura, por ejemplo Documentos\AzerothLab,
+   y ejecuta INICIAR.bat. A partir de aqui no necesitan cuenta GitHub.
+
+SIGUIENTES VERSIONES (solo tu)
+1. Extrae el nuevo ZIP que recibas en una carpeta distinta de trabajo,
+   cierra cualquier AzerothLab abierto y ejecuta PUBLICAR_VERSION.bat.
+   El script propone el repositorio usado anteriormente en este PC.
+2. Comprueba la carpeta PUBLICAR\vX.Y.Z y las instrucciones generadas.
+   Crea una release nueva con esa etiqueta, adjunta el .json.gz y el ZIP
+   y publica con Set as latest. Escribe los cambios en el cuerpo de la release.
+3. Al abrir sus aplicaciones, tus amigos veran el aviso, y podran pulsar
+   Actualizar ahora. Tambien tienen Actualizaciones en el menu lateral.
+   Se comprueba cada seis horas mientras permanece abierta la aplicacion.
+   No hay instalaciones silenciosas ni actualizacion forzada durante el juego.
+
+SEGURIDAD Y RECUPERACION
+- El cliente solo consulta el repositorio publico indicado en ACTUALIZACIONES.json.
+  GitHub API entrega el SHA-256 del asset; si falta o no coincide, no se instala.
+  El checksum detecta corrupcion, no es una firma independiente del autor.
+  Protege tu cuenta GitHub con 2FA, y no delegues permisos de releases.
+- El actualizador v1 solo admite releases estables con etiqueta numerica vX.Y.Z
+  y el asset de nombre exacto indicado arriba. Publica una nueva version
+  superior si tienes que corregir una release. No reemplaces una ya publicada.
+- Las versiones se guardan en versiones\X.Y.Z. El ejecutable Node y el
+  lanzador estable no se sobrescriben. Si cambia el runtime o protocolo
+  del actualizador, habra que distribuir un nuevo ZIP completo manualmente.
+- Antes de activar la version se copia SQLite (con la aplicacion cerrada) a
+  %LOCALAPPDATA%\AzerothLab\CopiasActualizacion. Las credenciales DPAPI
+  no se copian al paquete ni se modifican por el actualizador.
+- Si el arranque no se confirma, se restaura la base y se inicia la version
+  anterior. La version fallida se bloquea hasta que se publique otra superior.
+  Si se corta la corriente durante el cambio, se recupera en el proximo inicio.
+  Una vez confirmado el arranque, no hay rollback automatico por errores
+  funcionales posteriores: conserva la copia, y publica un parche superior.
+- Elimina manualmente versiones antiguas y copias si necesitas espacio,
+  con la aplicacion cerrada. NO borres estado-version.json ni la version activa.
+- Para un fallo de bloqueo: cierra las consolas de AzerothLab. Si persiste un
+  bloqueo sin ningun proceso Node de AzerothLab activo, consulta al administrador
+  antes de eliminar %LOCALAPPDATA%\AzerothLab\actualizador.lock.
+
+Documentacion: https://docs.github.com/es/repositories/releasing-projects-on-github/managing-releases-in-a-repository

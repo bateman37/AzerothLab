@@ -1,0 +1,567 @@
+{
+ "route": [
+  [
+   "Vigilia de Morgan",
+   "Completa La amenaza de los dragonantes con Helendis Rivacuerno.",
+   "Consulta la cadena de Onyxia en Misiones para preparar tu primera visita a BRD.",
+   4182
+  ],
+  [
+   "Subasta y libro",
+   "Comprueba que tienes Resplandor Arcano. Si te falta, busca Escrito sobre Resplandor Arcano en la subasta.",
+   "Da 31 de intelecto al grupo del objetivo durante una hora.",
+   0
+  ],
+  [
+   "Instructor",
+   "Compara tus talentos con Arcano/Fuego 32/16/3. Reserva la segunda especialización para Escarcha 17/0/34.",
+   "En Builds tienes enlaces a los árboles. Solo paga el cambio si lo necesitas.",
+   0
+  ],
+  [
+   "Legado · Ingenio",
+   "Gastronomía 3, Este muerto está muy vivo 2, Permanencia 2, Diplomático 3 y Ahorro de componentes 1.",
+   "Son 11 puntos. Con el punto 12 sube Diplomático a 4/5.",
+   0
+  ],
+  [
+   "Forjaz · 44, 51",
+   "Habla con Deliana. Entrega 15 muestras de sangre de Cuna del Invierno, 20 de oro y las ataduras cuando te compense.",
+   "Conserva tres piezas de Magister equipadas hasta que compense perder el bonus.",
+   84149
+  ],
+  [
+   "Tierras de la Peste",
+   "Equipa la Comisión del Alba Argenta para recoger piedras de la Plaga.",
+   "Llévala en Scholomance y Stratholme cuando mates no-muertos.",
+   0
+  ],
+  [
+   "Scholomance",
+   "Haz la ruta completa hasta Gandling. Busca una cuarta pieza de Magister, bastón y varita.",
+   "Una sola visita te permite buscar varias mejoras y subir reputación.",
+   0
+  ],
+  [
+   "Stratholme",
+   "Visita ambas alas. Busca a Forresten, Willey, Balnazzar y al Barón.",
+   "Botas, piernas y collar. Consulta Botín para ver las alternativas.",
+   0
+  ],
+  [
+   "La Masacre",
+   "Acepta El refresco arcano en la biblioteca antes de matar a Hydrospawn en el ala este.",
+   "Conjurar agua de rango 7 para tu grupo.",
+   7463
+  ],
+  [
+   "BRD",
+   "Busca al alguacil Windsor en el bloque de detención. Aprovecha para avanzar la cadena de la princesa.",
+   "Combina el acceso a Onyxia con el anillo de la princesa.",
+   4241
+  ],
+  [
+   "LBRS",
+   "Recoge las órdenes de Vermiothalak y entrégalas a Maxwell. Acepta la misión para matar a Drakkisath.",
+   "Necesitas la misión de matar a Drakkisath para elegir el Ojo de la Bestia.",
+   5089
+  ],
+  [
+   "UBRS",
+   "Asegúrate de que alguien tenga el sello. Derrota a Drakkisath y entrega la misión.",
+   "Puedes obtener el Ojo de la Bestia y optar al emblema en la misma visita.",
+   5102
+  ],
+  [
+   "Bahía del Botín",
+   "Revisa tus reales. Cada jefe elegible solo los concede una vez al día.",
+   "Alterna mazmorras. En Recursos tienes la lista de compras.",
+   0
+  ],
+  [
+   "Bolsas",
+   "Prepara agua, gemas de maná, pociones, aceite de zahorí, comida y partículas arcanas si las necesitas.",
+   "Acordad las interrupciones y el control de enemigos antes del primer combate.",
+   0
+  ],
+  [
+   "Cavernas del Túmulo",
+   "Busca grupo de 10. Entra cuando tu grupo te vea preparada.",
+   "Sube Los Observadores dentro. El tramo final requiere progresión del grupo.",
+   0
+  ],
+  [
+   "Cima Hyjal",
+   "Apúntate con 20 jugadores. Empieza a subir Guardianes de Hyjal.",
+   "No esperes a tener la reputación para empezar la banda.",
+   0
+  ],
+  [
+   "Onyxia",
+   "Entrega la sangre a Haleh. Antes de entrar, comprueba que llevas el Amuleto Pirodraco.",
+   "Banda de 40. El amuleto es personal.",
+   6502
+  ]
+ ],
+ "loot": [
+  [
+   16683,
+   "Ataduras de Magister",
+   "UBRS / LBRS",
+   "BoE · Subasta",
+   "Muñecas · Primera mejora de la cadena T0.5."
+  ],
+  [
+   16684,
+   "Guantes de Magister",
+   "Scholomance",
+   "BoE · Subasta",
+   "Manos · Segunda fase de la cadena."
+  ],
+  [
+   16685,
+   "Cinturón de Magister",
+   "Varias mazmorras",
+   "BoE · Subasta",
+   "Cintura · Mantén tres piezas para el bonus de +18."
+  ],
+  [
+   16689,
+   "Manto de Magister",
+   "Scholomance",
+   "Ras Levescarcha",
+   "Hombros · Para la mejora a Hechicero."
+  ],
+  [
+   16686,
+   "Corona de Magister",
+   "Scholomance",
+   "Gandling",
+   "Cabeza · Para la última fase de Hechicero."
+  ],
+  [
+   13937,
+   "Headmaster’s Charge",
+   "Scholomance",
+   "Gandling",
+   "Bastón · Prioridad alta si llevas arma de misiones."
+  ],
+  [
+   13938,
+   "Bonecreeper Stylus",
+   "Scholomance",
+   "Gandling",
+   "Varita · Excelente objetivo pre-raid."
+  ],
+  [
+   22433,
+   "Don Mauricio’s Band of Domination",
+   "Scholomance",
+   "Gandling",
+   "Anillo · Alternativa mientras ahorras reales."
+  ],
+  [
+   18681,
+   "Burial Shawl",
+   "Scholomance",
+   "Jefes de las salas inferiores",
+   "Hombros · Alternativa directa."
+  ],
+  [
+   16682,
+   "Botas de Magister",
+   "Stratholme",
+   "Hearthsinger Forresten",
+   "Pies · Busca a Forresten en la parte viva."
+  ],
+  [
+   16687,
+   "Leotardos de Magister",
+   "Stratholme",
+   "Barón Osahendido",
+   "Piernas · Prioridad para mantener tres piezas."
+  ],
+  [
+   22403,
+   "Nacreous Shell Necklace",
+   "Stratholme",
+   "Cañonero jefe Willey",
+   "Cuello · Primera opción."
+  ],
+  [
+   12103,
+   "Estrella de Mystaria",
+   "Stratholme",
+   "Balnazzar",
+   "Cuello · Alternativa con golpe."
+  ],
+  [
+   19812,
+   "Runa del Alba",
+   "Stratholme",
+   "The Active Agent",
+   "Alhaja situacional contra no-muertos."
+  ],
+  [
+   12543,
+   "Songstone of Ironforge",
+   "BRD",
+   "Cadena de la princesa",
+   "Anillo · Recompensa para la Alianza."
+  ],
+  [
+   11662,
+   "Ban’thok Sash",
+   "BRD",
+   "Ok’thor en la arena",
+   "Cintura · Comprueba el bonus de Magister."
+  ],
+  [
+   11822,
+   "Omnicast Boots",
+   "BRD",
+   "Señor Gólem Argelmach",
+   "Pies · Alternativa de transición."
+  ],
+  [
+   14513,
+   "Patrón de Toga del Archimago",
+   "LBRS",
+   "Firebrand Pyromancer",
+   "Sastrería 295. La toga se liga al recogerla."
+  ],
+  [
+   22231,
+   "Kayser’s Boots of Precision",
+   "LBRS",
+   "Maestro de guerra Voone",
+   "Pies · Para ganar golpe."
+  ],
+  [
+   13213,
+   "Smolderweb’s Eye",
+   "LBRS",
+   "Madre Telabrasada",
+   "Alhaja · Alternativa provisional."
+  ],
+  [
+   12780,
+   "Órdenes del general Drakkisath",
+   "LBRS",
+   "Vermiothalak",
+   "Objeto de misión. Entrega antes de UBRS."
+  ],
+  [
+   13968,
+   "Ojo de la Bestia",
+   "UBRS",
+   "Misión de Drakkisath",
+   "Alhaja · Elígela al entregar la misión."
+  ],
+  [
+   22268,
+   "Draconic Infused Emblem",
+   "UBRS",
+   "General Drakkisath",
+   "Alhaja · Combínala con el Ojo de la Bestia."
+  ],
+  [
+   22267,
+   "Spellweaver’s Turban",
+   "UBRS",
+   "General Drakkisath",
+   "Cabeza · Alternativa a la corona."
+  ],
+  [
+   16688,
+   "Toga de Magister",
+   "UBRS",
+   "General Drakkisath",
+   "Pecho · Guarda la pieza para T0.5."
+  ],
+  [
+   18534,
+   "Rod of the Ogre Magi",
+   "La Masacre Norte",
+   "Cofre del tributo",
+   "Bastón · Alternativa si no cae el de Gandling."
+  ],
+  [
+   14152,
+   "Toga del Archimago",
+   "Sastrería",
+   "Fabricación propia",
+   "Pecho · +40 de poder con hechizos, +1% de crítico y +12 de intelecto."
+  ],
+  [
+   18405,
+   "Cinturón del Archimago",
+   "Sastrería",
+   "Fabricación o subasta",
+   "Compra opcional. Compara su coste con el Cordón de mago."
+  ]
+ ],
+ "builds": [
+  [
+   "PvE titular",
+   "32/16/3",
+   "Arcano y Fuego",
+   "Buen daño inicial y en mazmorras. Aprovecha Misiles con proc y Piroexplosión a tres cargas. Vigila el maná.",
+   "https://www.wowhead.com/forever/talent-calc/mage/vgakgd050205203100311531-525000012001-003"
+  ],
+  [
+   "PvP titular",
+   "17/0/34",
+   "Escarcha y silencio",
+   "Barrera y silencio para duelos y campos de batalla. Con Dedos de Escarcha combina Descarga de Escarcha y Lanza de hielo.",
+   "https://www.wowhead.com/forever/talent-calc/mage/vgakgd050204220002--050531300121331231_t0/2BEDkGPnMrStttQvf0BGffDfHfN"
+  ],
+  [
+   "PvE",
+   "16/32/3",
+   "Fuego profundo",
+   "Gana terreno en jefes largos. En las simulaciones de NAG supera a Arcano/Fuego a partir de dos minutos y medio.",
+   "https://nextaction.guide/talents?b=0502052001001-55500001230133031-003&c=mage"
+  ],
+  [
+   "PvE",
+   "Variable",
+   "Agostar",
+   "Lanzamientos cortos para peleas con mucho movimiento y cambios de objetivo.",
+   "https://www.wowhead.com/forever/guide/classes/mage/fire/talent-builds-pve-dps"
+  ],
+  [
+   "PvE",
+   "35/13/3",
+   "Arcano profundo",
+   "Más utilidad e interrupciones. Pierde la sinergia de Piroexplosión y rinde peor en un solo objetivo.",
+   "https://www.wowhead.com/forever/talent-calc/mage/vgakgd050205223101311531-5500003-003"
+  ],
+  [
+   "PvE",
+   "0/29/22",
+   "Pirofrío",
+   "Combina ambas escuelas. Menos daño sostenido que Fuego en las pruebas de NAG.",
+   "https://www.wowhead.com/forever/talent-calc/mage/vgakgd-5550000123011303-2035010311013002"
+  ],
+  [
+   "PvE",
+   "12/5/34",
+   "Escarcha eficiente",
+   "Ahorra maná y controla grupos. Buena alternativa para farmear.",
+   "https://nextaction.guide/talents?b=203205-5-053500031101331251&c=mage"
+  ],
+  [
+   "PvE",
+   "18/0/33",
+   "Escarcha y Meditación",
+   "Recupera maná mientras lanzas. Algo por debajo de 12/5/34 en las pruebas de NAG.",
+   "https://nextaction.guide/talents?b=2032250100003--053500001121331251&c=mage"
+  ],
+  [
+   "PvP",
+   "17/0/34",
+   "Variante de alcance",
+   "Conserva Alcance ártico para controlar desde lejos. Si te falta golpe puedes pasar dos puntos a Precisión.",
+   "https://timesaver.gg/guides/wow-forever/mage/frost/pvp"
+  ],
+  [
+   "PvP",
+   "20/0/31",
+   "Control",
+   "Para partidas largas con poco golpe. Ganas maná y Nova mejorada a costa de alcance y daño de Cono de frío.",
+   "https://conquestcapped.com/guides/wow-forever/frost-mage-pvp-talents/"
+  ],
+  [
+   "PvP",
+   "18/0/33",
+   "Meditación en BG",
+   "En variantes observadas se refuerza Ventisca y se sacrifica el silencio. Es distinto del árbol PvE.",
+   "https://timesaver.gg/guides/wow-forever/mage/frost/pvp"
+  ],
+  [
+   "PvP",
+   "10/0/41",
+   "Escarcha de grupo",
+   "Buen control en peleas multitudinarias. Renuncias al silencio de Contrahechizo mejorado.",
+   "https://wowcamp.fun/en/pvp/mage/"
+  ],
+  [
+   "PvP",
+   "21/0/30",
+   "Presencia mental",
+   "Polimorfia instantánea para anular a un sanador. Pierdes Barrera de hielo.",
+   "https://wowcamp.fun/en/pvp/mage/"
+  ],
+  [
+   "PvP híbrido",
+   "0/30/21",
+   "Elemental",
+   "Onda explosiva y Bloque de hielo. Para presión en área.",
+   "https://wowcamp.fun/en/pvp/mage/"
+  ],
+  [
+   "PvP híbrido",
+   "31/0/20",
+   "Poder y Bloque",
+   "Conserva Poder Arcano y Bloque de hielo. Menos defensas que Escarcha profunda.",
+   "https://wowcamp.fun/en/pvp/mage/"
+  ],
+  [
+   "PvP",
+   "7/0/44",
+   "Escarcha profunda",
+   "Reparto observado. No se ha verificado un árbol completo de referencia.",
+   "https://timesaver.gg/guides/wow-forever/mage/frost/pvp"
+  ],
+  [
+   "PvP",
+   "12/0/39",
+   "Escarcha profunda",
+   "Reparto observado. No se ha verificado un árbol completo de referencia.",
+   "https://timesaver.gg/guides/wow-forever/mage/frost/pvp"
+  ]
+ ],
+ "resources": [
+  [
+   "Reputación",
+   "Alba Argenta",
+   "Honorable y luego Exaltado",
+   "Recoge piedras en Scholomance y Stratholme. Guárdalas hasta Honorable para aprovechar mejor las entregas.",
+   "https://www.method.gg/wow-forever/argent-dawn-reputation-guide-in-wow-forever-how-to-earn-rep-all-argent-dawn-items"
+  ],
+  [
+   "Reputación",
+   "Los Observadores",
+   "Desde Amistoso",
+   "Anillos de luminosidad por rango. Intendente en Cuna del Invierno, 52.8, 40.4.",
+   "https://www.wowhead.com/forever/es/guide/reputation/the-watchers-quests-quartermaster-rewards"
+  ],
+  [
+   "Reputación",
+   "Guardianes de Hyjal",
+   "Reverenciado",
+   "Sube dentro de la banda para desbloquear la segunda pieza artesanal de T1 mediante Rousing Seed Pod.",
+   "https://www.wowhead.com/forever/guide/reputation/guardians-of-hyjal-quests-quartermaster-rewards"
+  ],
+  [
+   "Reputación",
+   "Fauces de Madera",
+   "Reverenciado",
+   "Para fabricar las hombreras con Sastrería 300. También puedes adquirirlas hechas.",
+   "https://www.wowhead.com/forever/es/item=19218"
+  ],
+  [
+   "Reales",
+   "Capa de tejido Arcano",
+   "75 reales",
+   "Pix Xizzix en Bahía del Botín, 28.4, 75.8. Mi primera compra si tu capa es de leveling.",
+   "https://mobalytics.gg/wow-forever/guides/tarnished-undermine-real"
+  ],
+  [
+   "Reales",
+   "Channeler’s Ring",
+   "75 reales",
+   "Completa la pareja con el anillo de la princesa de BRD.",
+   "https://mobalytics.gg/wow-forever/guides/tarnished-undermine-real"
+  ],
+  [
+   "Reales",
+   "Weakness Analyzer",
+   "125 reales",
+   "Sáltalo si ya tienes las dos alhajas de Drakkisath.",
+   "https://mobalytics.gg/wow-forever/guides/tarnished-undermine-real"
+  ],
+  [
+   "Reales",
+   "Cordón de mago",
+   "100 reales",
+   "Alternativa al Cinturón del Archimago si te sale muy caro.",
+   "https://mobalytics.gg/wow-forever/guides/tarnished-undermine-real"
+  ],
+  [
+   "Campamento",
+   "Laúd encantado",
+   "Encantamiento 20",
+   "Aporta tú el laúd si falta Marca de lo Salvaje. Solo puedes colocar un elemento por hora.",
+   "https://worldofwarcraft.blizzard.com/es-es/news/24301516/"
+  ],
+  [
+   "Campamento",
+   "Pozo de maná",
+   "Alquimia 20",
+   "Pídeselo al alquimista. No se acumula con Bendición de sabiduría.",
+   "https://www.wowhead.com/forever/item=279956/mana-well"
+  ],
+  [
+   "Campamento",
+   "Cuenco con pescado",
+   "Pesca 20",
+   "Da un 8% más de estadísticas si falta Bendición de reyes. Pesca es una profesión secundaria.",
+   "https://worldofwarcraft.blizzard.com/es-es/news/24301516/"
+  ],
+  [
+   "Sastrería",
+   "Toga del Archimago",
+   "Sastrería 295",
+   "12 madejas de paño rúnico, 8 esencias de cada tipo (fuego, aire, tierra y agua), 2 hilos rúnicos y 10 tintes viridianos.",
+   "https://www.wowhead.com/forever/item=14513/pattern-robe-of-the-archmage"
+  ],
+  [
+   "Equipo",
+   "Magister y Hechicero",
+   "T0 y T0.5",
+   "Mejora primero las muñecas, luego los guantes y el cinturón. Compara los bonus antes de canjear.",
+   "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+  ],
+  [
+   "Equipo",
+   "Piezas por ranura",
+   "Pre-raid",
+   "Prioriza mejoras fáciles y conserva un conjunto con aguante para PvP.",
+   "https://www.wowhead.com/forever/es/guide/classes/mage/arcane/bis-gear"
+  ],
+  [
+   "Clase",
+   "Agua de rango 7",
+   "La Masacre",
+   "Acepta El refresco arcano antes de matar al elemental del ala este.",
+   "https://www.wowhead.com/forever/quest=7463/arcane-refreshment"
+  ],
+  [
+   "Bandas",
+   "Armonización",
+   "Onyxia",
+   "Sigue la cadena de la Alianza antes de tus visitas a Roca Negra.",
+   "https://www.wowhead.com/forever/es/attunement"
+  ],
+  [
+   "Combate",
+   "Preparación de banda",
+   "Consumibles",
+   "Aceite de zahorí, elixir Arcano superior, pociones de maná y comida. Reserva los encantamientos caros para piezas duraderas.",
+   "https://www.wowhead.com/forever/guide/classes/mage/arcane/enchants-consumables-pve-dps"
+  ],
+  [
+   "Combate",
+   "Arcano y Fuego",
+   "PvE",
+   "Revisa las prioridades de rotación y compara el maná que te queda al terminar cada jefe.",
+   "https://mobalytics.gg/wow-forever/classes/arcane-mage-guide"
+  ],
+  [
+   "Combate",
+   "Simulaciones",
+   "PvE",
+   "Compara duración del combate y equipo antes de cambiar de especialización.",
+   "https://nextaction.guide/guides/mage"
+  ],
+  [
+   "Combate",
+   "Escarcha",
+   "PvP",
+   "Liljaina explica los talentos desde el minuto 5:11 y la rotación desde el 5:58.",
+   "https://www.youtube.com/watch?v=Zr7yMup7es8&t=311s"
+  ]
+ ]
+}
