@@ -1,0 +1,105 @@
+AZEROTHLAB 1.0.3 | WINDOWS 10/11 x64 | EU NORMAL | ALIANZA NIVEL 60
+24 de diciembre de 2026
+
+SI YA USAS 1.0.0, 1.0.1 O 1.0.2
+1. El administrador debe publicar v1.0.3 en bateman37/AzerothLab.
+2. Abre tu instalación habitual de 1.0.0, 1.0.1 o 1.0.2 con INICIAR.bat.
+3. Actualizaciones > Buscar actualizaciones > Actualizar ahora.
+4. Confirma la instalación. La aplicación descarga el paquete, guarda una
+   copia de SQLite, reinicia y muestra 1.0.3. El primer arranque puede tardar.
+5. Comprueba tu personaje, profesiones, marcas, notas y equipo.
+
+Utiliza el actualizador desde la carpeta que ya tienes. El ZIP completo
+sirve para instalaciones nuevas o anteriores a la versión 1.0.0.
+
+INSTALACIÓN COMPLETA
+1. Cierra cualquier AzerothLab abierto, incluida su consola.
+2. Extrae TODO el ZIP en una carpeta con permiso de escritura.
+3. Ejecuta INICIAR.bat y deja la consola abierta mientras usas la aplicación.
+4. Si el navegador no se abre, visita http://127.0.0.1:47604/.
+No se instala Node, Python, PostgreSQL, SQLite ni Docker por separado.
+El repositorio bateman37/AzerothLab ya está configurado.
+
+DATOS PERSONALES
+Se conservan en %LOCALAPPDATA%\AzerothLab, separados del programa.
+La actualización conserva personajes, marcas, tareas, notas y configuración.
+Las claves de Blizzard permanecen en el mismo almacén protegido de Windows.
+No compartas tu carpeta de datos personales con tus amigos; distribuye el ZIP.
+La copia previa a cada actualización está en CopiasActualizacion, dentro de
+la carpeta de datos. Un arranque fallido restaura SQLite y la versión anterior.
+Las instalaciones anteriores a SQLite conservan su migración de PGlite.
+
+NOVEDADES 1.0.3
+
+EXPORTAR PERSONAJE PARA CHATGPT
+1. Elige el personaje y pulsa Actualizar. Si acabas de cambiar de equipo,
+   sal al selector de personajes y espera a que Blizzard publique el cambio.
+2. Pulsa «Exportar personaje para ChatGPT» junto a «Actualizar». Con poco
+   espacio, busca el icono de descarga. En «Mi personaje» también puedes
+   iniciar la conexión si aún no has sincronizado el perfil.
+3. Revisa el TXT en Descargas y adjúntalo a la conversación que tú elijas.
+   La aplicación no abre ChatGPT ni envía el archivo automáticamente.
+4. Si el equipo figura como lectura anterior, sincroniza de nuevo antes
+   de decidir qué pieza sustituir. Las fechas del TXT se indican en UTC.
+
+El archivo contiene el nombre del personaje, su clase, raza y especialización,
+equipo por ranura, ID, nivel, encantamientos y atributos disponibles. Indica
+conjuntos reconocidos según el catálogo, estadísticas, talentos, reputaciones,
+profesiones y recetas comunicadas. Añade hitos conocidos de Onyxia y, para los
+magos, de Hechicero. Las preferencias de Hoy y la especialización objetivo
+aparecen aparte. Sincroniza con esta versión para ampliar las estadísticas.
+Las ranuras sin datos quedan sin confirmar. No se incluyen bolsas, banco,
+marcas manuales, notas, tareas, hermandad ni credenciales de Battle.net.
+El TXT es una copia local que tú controlas. Guárdala solo si la necesitas.
+
+FUNCIONES DE LA VERSIÓN 1.0.2
+
+EQUIPO
+- Elige Lista o Mosaico en la cabecera. La primera vez se abre la lista.
+  El navegador recuerda tu elección si permite el almacenamiento local.
+- Cada fila del mosaico tiene una ranura, la pieza actual y las alternativas
+  numeradas. El escudo dorado identifica una pieza puesta, la marca verde
+  indica que ya la tienes y el reloj señala una lectura anterior.
+- Pasa el ratón o usa Tab para consultar una ficha. Pulsa el icono para
+  abrir la comparación completa. Si falta una imagen se usan las iniciales.
+- Puedes filtrar por ranura en ambas vistas. Abre «Prioridades y fuentes»
+  para consultar el detalle del catálogo y los enlaces de tu especialización.
+
+HOY
+- Ajusta tiempo y enfoque para recalcular el plan. Las duraciones son
+  orientativas. La aplicación indica los minutos libres si sobran.
+- Abre cualquier actividad para ver sus detalles. Las casillas permiten
+  marcar las tareas que se pueden confirmar a mano.
+- Consulta el progreso de Equipo, Onyxia y Mi ruta en las tarjetas inferiores.
+- A la derecha tienes tu configuración y los avisos de profesión. En una
+  pantalla estrecha se colocan en una columna.
+- Abre un aviso para ver sus requisitos o registrar una nota. Los tiempos
+  de Tela lunar, transmutaciones y Salero se basan en el último uso manual.
+  El botón «Fecha y hora» permite corregir el registro.
+
+ALCANCE DEL CATÁLOGO
+Mago, Pícaro, Chamán, Druida y Guerrero. Dieciséis configuraciones y tres
+objetivos: 48 combinaciones. El catálogo bruto tiene 1.164 IDs; cada personaje
+ve el subconjunto compatible con clase, ranura, fase y Alianza.
+Se incluyen 333 notas de contexto y 543 objetos con procedencias estructuradas.
+Las listas PvE se revisaron con guías de especialización de Forever. JcJ conserva
+las selecciones de honor existentes y señala las fuentes con incertidumbre.
+Las fichas parciales se identifican. No se certifica un BiS universal ni se simula
+el daño de todas las combinaciones; conjuntos, golpe y efectos importan.
+
+Las guías de todas las profesiones son específicas, pero el cálculo detallado
+de tramos/materiales sigue disponible para Sastrería y Encantamiento: son las
+profesiones con catálogo local de recetas. Las demás tienen guía, hitos y
+contadores cuando corresponda, sin cantidades de fabricación inventadas.
+Las misiones comunes y el historial se mantienen. No se promete un catálogo
+exhaustivo nuevo de todas las cadenas exclusivas de cada clase o raza.
+
+PRUEBAS Y LÍMITES
+La aplicación incluye pruebas de las dos vistas, los filtros, el planificador,
+los perfiles y el guardado local. Se ha probado la descarga en Chromium con perfiles de
+prueba. Queda por comprobar el uso en Windows con una cuenta real de Blizzard.
+
+FUENTES
+Abre «Fuentes y licencias» en el pie. En Equipo, «Fuentes de esta lista» muestra
+la referencia de la especialización. Los hitos de profesiones enlazan su ficha.
+Los informes de revisión están también en Aplicacion\src\credits.

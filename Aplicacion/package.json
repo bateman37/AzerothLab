@@ -1,0 +1,24 @@
+{
+  "name": "azerothlab",
+  "version": "1.0.3",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "start": "node local.mjs",
+    "test": "node --test --test-concurrency=1 tests/portable.test.js tests/adaptive.test.js tests/profile-guides.test.js tests/professions.test.js tests/gear-review.test.js tests/dashboard.test.js tests/export.test.js",
+    "validate": "node scripts/validate-artifact.mjs",
+    "dev": "node local.mjs --sin-navegador",
+    "test:all": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "linkedom": "0.18.15"
+  }
+}

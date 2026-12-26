@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS personal_plan (
+  owner_key TEXT PRIMARY KEY NOT NULL,
+  revision INTEGER NOT NULL,
+  body TEXT NOT NULL
+);

@@ -1,0 +1,43 @@
+# Dependencias, compilación y runtime de la distribución
+node_modules/
+/Aplicacion/worker/
+/Aplicacion/dist/
+/Aplicacion/node.exe
+/Aplicacion/.openai/
+coverage/
+*.log
+
+# Datos de uso, credenciales, exportaciones y copias
+.env
+.env.*
+!.env.example
+*.dpapi
+*.dpapi.*
+*.db
+*.db-*
+*.db.*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.pg.gz
+*.pem
+*.pfx
+AzerothLab_*.txt
+CopiasActualizacion/
+publicador.json
+actualizador.lock
+
+# Actualizador y paquetes de distribución
+/versiones/
+/PUBLICAR/
+/estado-version.json
+/estado-version.json.*.tmp
+*.zip
+AzerothLab-update*.json.gz
+
+# Configuración local del editor o del sistema
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
